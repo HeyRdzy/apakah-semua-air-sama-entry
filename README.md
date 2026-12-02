@@ -9,9 +9,9 @@ dalam Bahasa Indonesia: apakah semua air sama, dan kenapa?
 
 ## Entry
 
-> Tidak: air keran Rp0, air galon Rp20 ribu, air restoran Rp50 ribu — airnya sama, yang kamu bayar sebenarnya ketakutanmu.
+> Tidak: air keran Rp0, air galon Rp20 ribu, air restoran Rp50 ribu — ketakutanmu: Rp50 ribu supaya tak minum yang gratis.
 
-(120 karakter, satu baris.)
+(120 karakter / 122 byte, satu baris.)
 
 ## Cara jalan
 
